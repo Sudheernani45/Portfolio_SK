@@ -1697,6 +1697,85 @@ body {
   margin-bottom: 0.35rem;
 }
 
+.github-card {
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 2.5vw, 1.75rem);
+  margin-bottom: 1.5rem;
+  padding: clamp(1.1rem, 3vw, 1.65rem);
+  border: 1px solid rgba(166, 243, 106, 0.22);
+  border-radius: 1rem;
+  background: linear-gradient(110deg, rgba(166, 243, 106, 0.1), rgba(15, 20, 25, 0.92) 58%);
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color 180ms ease, transform 180ms ease, background-color 180ms ease;
+}
+
+.github-card:hover,
+.github-card:focus-visible {
+  transform: translateY(-2px);
+  border-color: rgba(166, 243, 106, 0.58);
+  outline: none;
+}
+
+.github-card-mark {
+  display: grid;
+  width: 3.25rem;
+  height: 3.25rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid rgba(166, 243, 106, 0.2);
+  border-radius: 0.8rem;
+  background: rgba(166, 243, 106, 0.1);
+  color: var(--accent);
+}
+
+.github-card-mark svg {
+  width: 1.7rem;
+  height: 1.7rem;
+  fill: currentColor;
+}
+
+.github-card-copy {
+  display: grid;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.github-card-label {
+  color: var(--accent);
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.github-card-copy strong {
+  font-size: clamp(1rem, 2vw, 1.3rem);
+  font-weight: 650;
+  letter-spacing: -0.035em;
+}
+
+.github-card-handle {
+  overflow-wrap: anywhere;
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+
+.github-card-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+  color: var(--text);
+  font-size: 0.72rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.github-card-action span {
+  color: var(--accent);
+}
+
 .contact-links {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -2101,6 +2180,20 @@ body {
 
   .contact-links {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .github-card {
+    gap: 0.8rem;
+  }
+
+  .github-card-mark {
+    width: 2.8rem;
+    height: 2.8rem;
+  }
+
+  .github-card-action {
+    gap: 0.25rem;
+    font-size: 0.65rem;
   }
 
   .site-footer {
